@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="344" viewBox="0 0 920 344" role="img" aria-labelledby="title desc">
+<title id="title">Accuracy gain from routing by historical net gain</title>
+<desc id="desc">Percentage point differences and 95% bootstrap intervals. The last two intervals include zero.</desc>
+<rect width="920" height="344" rx="12" fill="#f7f9fc"/>
+<g font-family="Arial, sans-serif" fill="#163349">
+<text x="28" y="40" font-size="23" font-weight="bold">Routing by historical net gain</text>
+<text x="28" y="65" font-size="15" fill="#456070">Accuracy difference in percentage points · 95% bootstrap intervals</text>
+<text x="28" y="101" font-size="13" font-weight="bold" fill="#456070">COMPARISON RULE</text>
+<text x="890" y="101" text-anchor="end" font-size="13" font-weight="bold" fill="#456070">ESTIMATE [95% INTERVAL]</text>
+<path d="M264.00 115 V300" stroke="#dce4ea"/>
+<text x="264.00" y="322" text-anchor="middle" font-size="14">−0.5</text>
+<path d="M340.00 115 V300" stroke="#617e91"/>
+<text x="340.00" y="322" text-anchor="middle" font-size="14">0</text>
+<path d="M416.00 115 V300" stroke="#dce4ea"/>
+<text x="416.00" y="322" text-anchor="middle" font-size="14">0.5</text>
+<path d="M492.00 115 V300" stroke="#dce4ea"/>
+<text x="492.00" y="322" text-anchor="middle" font-size="14">1</text>
+<path d="M568.00 115 V300" stroke="#dce4ea"/>
+<text x="568.00" y="322" text-anchor="middle" font-size="14">1.5</text>
+<path d="M644.00 115 V300" stroke="#dce4ea"/>
+<text x="644.00" y="322" text-anchor="middle" font-size="14">2</text>
+<text x="28" y="140" font-size="17" font-weight="bold">Initial error rate</text>
+<text x="28" y="159" font-size="14" fill="#456070">All 57 subjects</text>
+<path d="M456.57 142 H590.87 M456.57 136 v12 M590.87 136 v12" stroke-width="2.5" stroke="#006f69"/>
+<circle cx="524.36" cy="142" r="6.5" fill="#006f69"/>
+<text x="890" y="148" text-anchor="end" font-family="monospace" font-size="15">+1.21 [+0.77, +1.65]</text>
+<text x="28" y="204" font-size="17" font-weight="bold">Initial error rate</text>
+<text x="28" y="223" font-size="14" fill="#456070">Excluding high-school math</text>
+<path d="M312.25 206 H452.15 M312.25 200 v12 M452.15 200 v12" stroke-width="2.5" stroke="#345e91"/>
+<circle cx="382.36" cy="206" r="6.5" fill="#345e91"/>
+<text x="890" y="212" text-anchor="end" font-family="monospace" font-size="15">+0.28 [−0.18, +0.74]</text>
+<text x="28" y="268" font-size="17" font-weight="bold">Disagreement rate</text>
+<text x="28" y="287" font-size="14" fill="#456070">All 57 subjects</text>
+<path d="M310.87 270 H440.01 M310.87 264 v12 M440.01 264 v12" stroke-width="2.5" stroke="#345e91"/>
+<circle cx="375.66" cy="270" r="6.5" fill="#345e91"/>
+<text x="890" y="276" text-anchor="end" font-family="monospace" font-size="15">+0.23 [−0.19, +0.66]</text>
+</g>
+</svg>
