@@ -57,3 +57,24 @@ assert report["avoided_bad_advice"] == 1
 - 各请求用独立上下文，统一模型版本、工具、采样参数和预算。提前固定评分标准，记录实际延迟和用量。不要将本题其他组的输出当作提示。
 - 主比较为 contrast 对 restate，同题胜负差按题计。另报每组纠正、损失和弃答。显式弃答算未得分，请求缺失直接报错。不要把 72 份请求当作 72 道独立题。
 - 题库和答案公开，仅供流程验证。本项目不会把在这套题上调过的规则称为独立盲测结果。
+
+## 运行试题
+
+在根目录运行下列命令，先导出请求，再用已经准备好的答案文件计分。两条命令之间需要由调用方完成复核。
+
+```sh
+python nextcheck.py export > requests.jsonl
+python nextcheck.py score predictions.csv
+```
+
+每行 JSON 有 `id`、`arm`、`prompt` 三个字段。只把 `prompt` 交给复核者。保存另外两个字段，用来把答案与原题、组别对齐。若使用 Windows PowerShell 5.1，请改用 PowerShell 7 或 Python 写出 UTF-8 文件。
+
+`predictions.csv` 必须是 UTF-8 编码，表头为 `id,arm,answer`。每道题的三个组别各占一行，答案限大写 A、B、C、D 或明确弃答的问号。超时、空答和格式错误不能记成弃答。所有 72 行到齐后再比较。
+
+想先离线验证导出和评分环节，可运行 `python examples/offline.py`。脚本在内存中让三组都保留初答，预期为各对 8 题、配对打平 24 题，不产生任何模型结果。
+
+## 自带数据
+
+按 [example.csv](example.csv) 的五列填写。每个 `id` 只出现一次。用独立评分规则把答案归一为标签，将复核者建议的选项填入 `proposal`，实际交卷答案填入 `final`。只有 `final` 可以填 `?`。然后执行 `python nextcheck.py audit 你的记录.csv`。
+
+试题要求比较复核指令，`plan` 则演示如何分配额外检查。试题不调用 `plan`，不能用试题的组间差异推断整个调度策略的效果。[英文说明](docs/guide.md)给出了两条路径各自的输入和限制。
