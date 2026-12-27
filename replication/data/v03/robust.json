@@ -1,0 +1,88 @@
+{
+  "all": {
+    "change": {
+      "added_fixes": -20.41366,
+      "gap": 0.23461,
+      "interval": [
+        -0.191631,
+        0.657968
+      ],
+      "positive_splits": 987,
+      "prevented_breaks": 36.920792,
+      "split_quantiles": [
+        0.043977,
+        0.615504,
+        1.656389
+      ]
+    },
+    "error": {
+      "added_fixes": 17.157135,
+      "gap": 1.212897,
+      "interval": [
+        0.766937,
+        1.65043
+      ],
+      "positive_splits": 1000,
+      "prevented_breaks": 68.182266,
+      "split_quantiles": [
+        0.870666,
+        1.372416,
+        1.900495
+      ]
+    }
+  },
+  "hs_math": [
+    [
+      71,
+      1,
+      33,
+      1
+    ],
+    [
+      108,
+      4,
+      50,
+      2
+    ]
+  ],
+  "omit_one_max": [
+    "professional_law",
+    1.540462
+  ],
+  "omit_one_min": [
+    "high_school_mathematics",
+    0.278655
+  ],
+  "without_hs_math": {
+    "change": {
+      "added_fixes": -16.925323,
+      "gap": 0.24962,
+      "interval": [
+        -0.176734,
+        0.682572
+      ],
+      "positive_splits": 973,
+      "prevented_breaks": 34.079208,
+      "split_quantiles": [
+        -0.035456,
+        0.465493,
+        0.920482
+      ]
+    },
+    "error": {
+      "added_fixes": -15.392669,
+      "gap": 0.278655,
+      "interval": [
+        -0.182533,
+        0.737857
+      ],
+      "positive_splits": 979,
+      "prevented_breaks": 34.541872,
+      "split_quantiles": [
+        0.007691,
+        0.506599,
+        0.931748
+      ]
+    }
+  }
+}

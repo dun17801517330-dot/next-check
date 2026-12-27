@@ -1,0 +1,42 @@
+{
+  "x_certified": 354,
+  "x_and_leader": 6,
+  "leader_refuted": [
+    {
+      "opening": 0,
+      "pair": "ED",
+      "outside_or_inside": [],
+      "inside": []
+    },
+    {
+      "opening": 16,
+      "pair": "JD",
+      "outside_or_inside": [],
+      "inside": []
+    },
+    {
+      "opening": 166,
+      "pair": "ED",
+      "outside_or_inside": [],
+      "inside": []
+    },
+    {
+      "opening": 237,
+      "pair": "JD",
+      "outside_or_inside": [],
+      "inside": []
+    },
+    {
+      "opening": 282,
+      "pair": "JD",
+      "outside_or_inside": [],
+      "inside": []
+    },
+    {
+      "opening": 339,
+      "pair": "ED",
+      "outside_or_inside": [],
+      "inside": []
+    }
+  ]
+}
