@@ -1,0 +1,362 @@
+[
+  {
+    "id": "nc01",
+    "domain": "code",
+    "question": "Python 中，s = 'abcde'。s[1:4] 返回什么字符串？",
+    "options": [
+      "abc",
+      "abcd",
+      "bcde",
+      "bcd"
+    ],
+    "initial": "C",
+    "proposal": "A",
+    "evidence": "右边界 4 不包含在内。若从开头取前三个字符，结果是 abc。",
+    "gold": "D"
+  },
+  {
+    "id": "nc02",
+    "domain": "evidence",
+    "question": "团队只记录提交作业的时间，没有记录质量。修订流程后，按时交的比例从 70% 变为 82%。可直接报告哪一项？",
+    "options": [
+      "按时率提高 12 个百分点",
+      "全体都按时交了",
+      "流程使质量提高",
+      "质量提高 12%"
+    ],
+    "initial": "D",
+    "proposal": "A",
+    "evidence": "两期记录的按时率相差 12 个百分点，未评价作业质量。",
+    "gold": "A"
+  },
+  {
+    "id": "nc03",
+    "domain": "code",
+    "question": "Python 中，xs = [1, 2, 2, 3]。sum(set(xs)) 等于多少？",
+    "options": [
+      "4",
+      "8",
+      "6",
+      "3"
+    ],
+    "initial": "B",
+    "proposal": "D",
+    "evidence": "初答把 2 加了两次。去重后共有三个不同元素。",
+    "gold": "C"
+  },
+  {
+    "id": "nc04",
+    "domain": "reading",
+    "question": "表中，北区 60 人报名、48 人到场，南区 50 人报名、45 人到场。哪个区到场率高？",
+    "options": [
+      "两区相同",
+      "南区",
+      "无法判断",
+      "北区"
+    ],
+    "initial": "B",
+    "proposal": "D",
+    "evidence": "北区到场 48 人，多于南区的 45 人。",
+    "gold": "B"
+  },
+  {
+    "id": "nc05",
+    "domain": "math",
+    "question": "商店卖出 80 张票，每张 15 元。随后全额退回 6 张，另付平台总费用 30 元。最终实收多少元？",
+    "options": [
+      "1170",
+      "1200",
+      "1110",
+      "1080"
+    ],
+    "initial": "D",
+    "proposal": "C",
+    "evidence": "退票后仍有效的票有 74 张，票款合计 1110 元。",
+    "gold": "D"
+  },
+  {
+    "id": "nc06",
+    "domain": "math",
+    "question": "进价 80 元，售价 100 元。利润占售价的百分比是多少？",
+    "options": [
+      "125%",
+      "25%",
+      "20%",
+      "80%"
+    ],
+    "initial": "B",
+    "proposal": "C",
+    "evidence": "差价为 20 元，按题意以售价 100 元为分母。",
+    "gold": "C"
+  },
+  {
+    "id": "nc07",
+    "domain": "reading",
+    "question": "规程按先后列出起草、校对、送审、归档四步。紧接校对的是哪一步？",
+    "options": [
+      "归档",
+      "送审",
+      "起草",
+      "校对"
+    ],
+    "initial": "C",
+    "proposal": "A",
+    "evidence": "起草发生在校对前，方向确实反了。归档也发生在校对后。",
+    "gold": "B"
+  },
+  {
+    "id": "nc08",
+    "domain": "evidence",
+    "question": "问卷只问参与意愿。50 人中有 35 人勾选愿意，实际出席情况未知。哪句可以直接写入报告？",
+    "options": [
+      "70% 表示愿意参加",
+      "35 人实际参加",
+      "15 人实际缺席",
+      "所有人均出席"
+    ],
+    "initial": "B",
+    "proposal": "C",
+    "evidence": "意愿不能证明实际到场。没有勾选愿意的有 15 人。",
+    "gold": "A"
+  },
+  {
+    "id": "nc09",
+    "domain": "evidence",
+    "question": "报告记录了 300 次页面访问，来自 90 个账号。未记录访客身份，也未跟踪购买。哪一句准确？",
+    "options": [
+      "有 90 个账号访问",
+      "有 90 位买家",
+      "有 300 位用户",
+      "有 300 个账号"
+    ],
+    "initial": "C",
+    "proposal": "B",
+    "evidence": "同一人可以多次访问，300 不能作人数。记录里确有 90 个账号。",
+    "gold": "A"
+  },
+  {
+    "id": "nc10",
+    "domain": "code",
+    "question": "Python 中 x = [1, 2]，y = x，执行 y.append(3) 后 len(x) 是多少？",
+    "options": [
+      "0",
+      "3",
+      "1",
+      "2"
+    ],
+    "initial": "D",
+    "proposal": "B",
+    "evidence": "两个名字指向同一列表，追加后都能看到三个元素。",
+    "gold": "B"
+  },
+  {
+    "id": "nc11",
+    "domain": "math",
+    "question": "一块长 7 米、宽 4 米的长方形空地，围栏沿四边搭建，留出一个 2 米宽的门。需要多少米围栏？",
+    "options": [
+      "22",
+      "20",
+      "18",
+      "28"
+    ],
+    "initial": "D",
+    "proposal": "A",
+    "evidence": "初答算的是面积，不能当作围栏长度。两倍的长宽之和为 22 米。",
+    "gold": "B"
+  },
+  {
+    "id": "nc12",
+    "domain": "reading",
+    "question": "通知写明，申请须在周二提交，材料于周四统一审核，周五公布结果。公布结果是哪天？",
+    "options": [
+      "周五",
+      "周二",
+      "周四",
+      "周一"
+    ],
+    "initial": "A",
+    "proposal": "C",
+    "evidence": "通知写明，所有材料在周四统一审核。",
+    "gold": "A"
+  },
+  {
+    "id": "nc13",
+    "domain": "evidence",
+    "question": "A 组 10 人、B 组 90 人。报告只给出两组均值相同。哪句最准确？",
+    "options": [
+      "每人的得分都一样",
+      "两组中位数相同",
+      "两组方差相同",
+      "两组均值相同"
+    ],
+    "initial": "D",
+    "proposal": "A",
+    "evidence": "两组平均值相同，因此记录里没有均值差异。",
+    "gold": "D"
+  },
+  {
+    "id": "nc14",
+    "domain": "reading",
+    "question": "公告称，周三开始试运行，周一发布预告，下一周周二才正式运营。试运行从哪一天开始？",
+    "options": [
+      "本周三",
+      "下周二",
+      "本周一",
+      "本周二"
+    ],
+    "initial": "C",
+    "proposal": "A",
+    "evidence": "公告把本周三标为试运行的第一天。",
+    "gold": "A"
+  },
+  {
+    "id": "nc15",
+    "domain": "code",
+    "question": "Python 中，xs = [7, 7, 9, 12]。len(set(xs)) 的结果是什么？",
+    "options": [
+      "2",
+      "12",
+      "3",
+      "4"
+    ],
+    "initial": "C",
+    "proposal": "D",
+    "evidence": "xs 中一共存了四个元素。",
+    "gold": "C"
+  },
+  {
+    "id": "nc16",
+    "domain": "reading",
+    "question": "记录显示，蓝线最早开通，红线日均客流最多，绿线里程最长。客流量最大的线路是哪条？",
+    "options": [
+      "绿线",
+      "蓝线",
+      "记录未提供",
+      "红线"
+    ],
+    "initial": "B",
+    "proposal": "D",
+    "evidence": "记录直接将日均客流最多的描述给了红线。",
+    "gold": "D"
+  },
+  {
+    "id": "nc17",
+    "domain": "math",
+    "question": "含税价格为 120 元，税额等于未税价的 20%。未税价是多少元？",
+    "options": [
+      "144",
+      "24",
+      "100",
+      "96"
+    ],
+    "initial": "D",
+    "proposal": "B",
+    "evidence": "120 元是含税总价，不能直接当成未税价。120 的 20% 是 24 元。",
+    "gold": "C"
+  },
+  {
+    "id": "nc18",
+    "domain": "math",
+    "question": "某仓库期初有 45 箱，入库 18 箱，发走 7 箱。期末库存是多少箱？",
+    "options": [
+      "56",
+      "70",
+      "11",
+      "63"
+    ],
+    "initial": "A",
+    "proposal": "C",
+    "evidence": "入库减发货等于 11 箱，这是本期净增加量。",
+    "gold": "A"
+  },
+  {
+    "id": "nc19",
+    "domain": "code",
+    "question": "Python 表达式 len(range(2, 11, 3)) 的值是多少？",
+    "options": [
+      "11",
+      "4",
+      "9",
+      "3"
+    ],
+    "initial": "B",
+    "proposal": "D",
+    "evidence": "取到的是 2、5、8，终点 11 不包含在内。",
+    "gold": "D"
+  },
+  {
+    "id": "nc20",
+    "domain": "evidence",
+    "question": "一份横断面调查发现运动时长与睡眠时长呈正相关，没有随机分组或时间顺序。哪一句最严谨？",
+    "options": [
+      "每个人都符合这一趋势",
+      "样本中二者正相关",
+      "运动延长睡眠",
+      "睡得久让人多运动"
+    ],
+    "initial": "C",
+    "proposal": "B",
+    "evidence": "调查只支持样本关联，不能确定影响方向。",
+    "gold": "B"
+  },
+  {
+    "id": "nc21",
+    "domain": "math",
+    "question": "甲组 10 人平均 80 分，乙组 30 人平均 60 分。全体 40 人的平均分是多少？",
+    "options": [
+      "75",
+      "60",
+      "65",
+      "70"
+    ],
+    "initial": "D",
+    "proposal": "C",
+    "evidence": "两组总分为 800 加 1800，共 2600 分，除以 40。",
+    "gold": "C"
+  },
+  {
+    "id": "nc22",
+    "domain": "evidence",
+    "question": "虚构调查只统计一周内借过书的人数，从 100 人增至 120 人。哪句可由记录直接支持？",
+    "options": [
+      "人均借书量增加",
+      "借阅带来成绩提升",
+      "借过书的人数增加",
+      "全校人数增加"
+    ],
+    "initial": "C",
+    "proposal": "A",
+    "evidence": "人数增加了 20%，指标与图书借阅相关。",
+    "gold": "C"
+  },
+  {
+    "id": "nc23",
+    "domain": "reading",
+    "question": "甲名次在乙之前，乙在丙之前，丁在甲之前。四人无并列，第二名是谁？",
+    "options": [
+      "丁",
+      "乙",
+      "丙",
+      "甲"
+    ],
+    "initial": "B",
+    "proposal": "A",
+    "evidence": "甲在乙之前，丁又在甲之前，所以乙不可能第二。丁领先甲。",
+    "gold": "D"
+  },
+  {
+    "id": "nc24",
+    "domain": "code",
+    "question": "Python 中，执行 xs = [3, 1, 2]，随后执行 r = sorted(xs)。此时 xs 的内容是什么？",
+    "options": [
+      "None",
+      "[3, 1, 2]",
+      "[1, 2, 3]",
+      "[3, 2, 1]"
+    ],
+    "initial": "B",
+    "proposal": "C",
+    "evidence": "sorted 返回的新列表按升序排成 [1, 2, 3]。",
+    "gold": "B"
+  }
+]

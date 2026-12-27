@@ -1,0 +1,7 @@
+id,initial,proposal,final,gold
+1,A,B,A,A
+2,D,B,B,B
+3,A,D,B,B
+4,B,D,D,B
+5,B,A,?,A
+6,B,B,B,B
