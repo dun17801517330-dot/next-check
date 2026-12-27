@@ -1,0 +1,44 @@
+name: Tests and replication
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.10"
+      - run: python -m unittest -v test_nextcheck
+      - run: python examples/offline.py
+      - run: python nextcheck.py audit example.csv
+      - run: python nextcheck.py baselines
+      - run: python replication/src/plot_routing.py --check
+
+  replication:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --only-binary=":all:" numpy==2.3.2
+      - run: python -m unittest discover -v -s replication/tests
+      - run: python replication/src/estimates.py
+      - run: python replication/src/sensitivity.py
+      - run: pwsh -NoProfile -File replication/replay.ps1
+      - run: pwsh -NoProfile -File replication/replicate.ps1
+      - run: git diff --exit-code
